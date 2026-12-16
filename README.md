@@ -22,4 +22,4 @@ Tailwind CSS (vía CDN)
 JavaScript (ES6+)
 
 ## Demo en vivo
-puedes probar la aplicación directamente aqui: [Ver demo] (https://wilmerf27.github.io/directorio-usuarios-api-rest/)
+puedes probar la aplicación directamente aqui: [Ver demo](https://wilmerf27.github.io/directorio-usuarios-api-rest/)
